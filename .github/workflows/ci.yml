@@ -1,0 +1,22 @@
+name: Validate EDI Fixtures
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Regenerate & verify deterministic fixtures
+        run: npm run generate && git diff --exit-code fixtures/
+      - name: Run zero-dependency structural validator
+        run: npm test
