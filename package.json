@@ -21,7 +21,7 @@
     "desadv",
     "test-fixtures"
   ],
-  "homepage": "https://edidock.pages.dev",
+  "homepage": "https://edidock.com",
   "repository": {
     "type": "git",
     "url": "https://github.com/danilobnt2/edi-x12-edifact-test-suite.git"

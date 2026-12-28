@@ -6,7 +6,7 @@
 A clean, MIT-licensed, **100% synthetic** commercial supply-chain EDI test fixture suite and zero-dependency Node.js validator covering **ANSI X12 (005010)** and **UN/EDIFACT (D96A / D01B)** — including the delimiter, release-escape, SSCC-18 hierarchy, and control-count edge cases that break real ERP and logistics parsers.
 
 > **Need to inspect, diff, validate, or batch-export ANSI X12 & UN/EDIFACT files to multi-sheet Excel (`.xlsx`), CSV, or JSON without uploading confidential trading-partner files to a server?**  
-> Try **[EdiDock](https://edidock.pages.dev)** — 100% browser-local UN/EDIFACT & ANSI X12 workbench (zero uploads).
+> Try **[EdiDock](https://edidock.com)** — 100% browser-local UN/EDIFACT & ANSI X12 workbench (zero uploads).
 
 ---
 
@@ -14,9 +14,9 @@ A clean, MIT-licensed, **100% synthetic** commercial supply-chain EDI test fixtu
 
 | Standard | Message Types Covered | Key Logistics / ERP Focus | Offline Guide |
 | :--- | :--- | :--- | :--- |
-| **ANSI X12 (005010)** | `850` PO, `855` PO Ack, `856` ASN, `810` Invoice, `846` Inventory, `997` Functional Ack | Exact 106-char `ISA` envelopes, `PO1`/`IT1`/`LIN` SKUs & GTINs, `HL` S→O→P→I trees, `MAN*GM` SSCC-18, `TDS` implied decimals | [X12 → Excel](https://edidock.pages.dev/x12-to-excel/) · [X12 850 PO → Excel](https://edidock.pages.dev/x12-850-po-to-excel/) · [X12 856 ASN Viewer](https://edidock.pages.dev/x12-856-asn-viewer/) |
-| **UN/EDIFACT (D96A / D01B)** | `ORDERS`, `ORDRSP`, `DESADV`, `INVOIC`, `PRICAT`, `CONTRL` | `UNA` custom delimiters & comma decimals (`UNA:+,? '`), `?+` / `?'` release escaping, `CPS`/`PAC`/`GIN` SSCC-18 pallets | [EDIFACT → Excel](https://edidock.pages.dev/edifact-to-excel/) · [DESADV → Excel](https://edidock.pages.dev/edifact-desadv-excel/) · [INVOIC → Excel](https://edidock.pages.dev/edifact-invoic-to-excel/) |
-| **Structural QA & Diff** | Valid + 4 Negative QA Fixtures | `ISA13/IEA02`, `ST02/SE02`, `SE01`, `UNB/UNZ`, `UNH/UNT`, `UNT01`, orphan `HL` parent checks | [EDI Diff & Validator](https://edidock.pages.dev/edi-segment-diff-validator/) |
+| **ANSI X12 (005010)** | `850` PO, `855` PO Ack, `856` ASN, `810` Invoice, `846` Inventory, `997` Functional Ack | Exact 106-char `ISA` envelopes, `PO1`/`IT1`/`LIN` SKUs & GTINs, `HL` S→O→P→I trees, `MAN*GM` SSCC-18, `TDS` implied decimals | [X12 → Excel](https://edidock.com/x12-to-excel/) · [X12 850 PO → Excel](https://edidock.com/x12-850-po-to-excel/) · [X12 856 ASN Viewer](https://edidock.com/x12-856-asn-viewer/) |
+| **UN/EDIFACT (D96A / D01B)** | `ORDERS`, `ORDRSP`, `DESADV`, `INVOIC`, `PRICAT`, `CONTRL` | `UNA` custom delimiters & comma decimals (`UNA:+,? '`), `?+` / `?'` release escaping, `CPS`/`PAC`/`GIN` SSCC-18 pallets | [EDIFACT → Excel](https://edidock.com/edifact-to-excel/) · [DESADV → Excel](https://edidock.com/edifact-desadv-excel/) · [INVOIC → Excel](https://edidock.com/edifact-invoic-to-excel/) |
+| **Structural QA & Diff** | Valid + 4 Negative QA Fixtures | `ISA13/IEA02`, `ST02/SE02`, `SE01`, `UNB/UNZ`, `UNH/UNT`, `UNT01`, orphan `HL` parent checks | [EDI Diff & Validator](https://edidock.com/edi-segment-diff-validator/) |
 
 *(Strictly commercial supply-chain, retail, and logistics EDI — contains zero healthcare/HIPAA claims or financial trading files.)*
 
