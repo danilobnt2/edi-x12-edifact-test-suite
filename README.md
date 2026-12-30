@@ -6,7 +6,7 @@
 A clean, MIT-licensed, **100% synthetic** commercial supply-chain EDI test fixture suite and zero-dependency Node.js validator covering **ANSI X12 (005010)** and **UN/EDIFACT (D96A / D01B)** — including the delimiter, release-escape, SSCC-18 hierarchy, and control-count edge cases that break real ERP and logistics parsers.
 
 > **Need to inspect, diff, validate, or batch-export ANSI X12 & UN/EDIFACT files to multi-sheet Excel (`.xlsx`), CSV, or JSON without uploading confidential trading-partner files to a server?**  
-> Try **[EdiDock](https://edidock.com)** — 100% browser-local UN/EDIFACT & ANSI X12 workbench (zero uploads).
+> Try **[EdiDock](https://edidock.com)** (Web App) or install the **[EdiDock Chrome Extension](https://chromewebstore.google.com/detail/hepenbinlhlcpojmpclehkclngedmegm)** — 100% browser-local UN/EDIFACT & ANSI X12 workbench (zero uploads).
 
 ---
 
